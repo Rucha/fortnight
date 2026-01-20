@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastel Page with Nav</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        nav {
+            background: #f8f9fa;
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav li {
+            margin: 0 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #555;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 20px;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background: #e0c3fc;
+        }
+        .section {
+            padding: 70px 20px 50px;
+            text-align: center;
+            color: #333;
+            min-height: 40vh;
+            scroll-margin-top: 70px;
+        }
+        #home {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        }
+        #about {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+        }
+                #contact {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.2em;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="section">
+        <h1>Welcome Home</h1>
+        <p>simple single-page website.</p>
+    </section>
+    
+    <section id="about" class="section">
+        <h1>About Us</h1>
+        <p>This ia about section of simple single-page website..</p>
+    </section>
+   
+    <section id="contact" class="section">
+        <h1>Ready to start your project?? </h1>
+        <h1>contact us today!!</h1>
+        <p>email@gmail.com</p>
+    </section>
+</body>
+</html>
